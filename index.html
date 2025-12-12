@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Play Quiz </title>
+    <link rel="stylesheet" href="app.css"/>
+
+</head>
+<body>
+    <div class="container">
+        <div id="home" class="flex-center flex-column">
+            <h1>Quick Quiz</h1>
+<button id ="btn" class="btn" href="/game">Let's Start </button>
+        </div>
+    </div>
+    <script>
+        // Ajouter un écouteur d'événements au bouton "Play"
+        document.getElementById('btn').addEventListener('click', function() {
+            // Rediriger vers la page game.html
+            window.location.href = 'game.html';
+        });
+    </script>
+</body>
+</html>
